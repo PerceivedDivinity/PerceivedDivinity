@@ -14,6 +14,6 @@
 
 ->⊹ !~[atabook](https://professorbirdhead.atabook.org/)~! ||| !~[strawpage](https://professorbirdhead.straw.page)~! ⊹<-
 
-->꒰ა !~[credit](https://pin.it/2UtO8WCxN)~! ໒꒱<-
+->꒰ა ![credit](https://pin.it/2UtO8WCxN)! ໒꒱<-
 
 ![](https://files.catbox.moe/btq8ww.png)
