@@ -2,7 +2,7 @@
 
 <p style="text align: center;">->⊹₊  birdhead ⑅ ˳⸜ ⸜  azure  ∿   minor ˎˊ˗⠀ <-</p>
   
-<p style="text align: center;">->=͟͟͞♡ he/they/it nonbinary  — demiromantic ぱ ႛ<-</p>
+<p style="text align: center;">->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-</p>
 
 ![](https://files.catbox.moe/7ei0y8.png)
 
