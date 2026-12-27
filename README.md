@@ -4,8 +4,6 @@
   
 <p style="text align: center;">->=͟͟͞♡ he/they/it nonbinary  — demiromantic ぱ ႛ<-</p>
 
-![](https://files.catbox.moe/w3urxx.gif)
-
 ![](https://files.catbox.moe/7ei0y8.png)
 
 <p style="text align: center;">-> 𓏲 ๋࣭ ࣪ esfj⠀  ̗̀ะ⠀2w3 269 -<-</p>
