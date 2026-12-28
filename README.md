@@ -8,7 +8,7 @@
 
 <p style="text align: center;">-> 𓏲 ๋࣭ ࣪ esfj⠀  ̗̀ะ⠀2w3 269 -<-</p>
 
-<p style="text align: center;">->*ੈ♡ still working on MY OWN layouts, bare with me ꔛ possible adhd + autism⠀₊˚୭⠀artist + writer + animator 𓂂𓈒𓏸<-</p>
+<p style="text align: center;">->*ੈ♡ still working on MY OWN layouts, bare with me + READ MY BOUNDARIES THANKS ꔛ possible adhd + autism⠀₊˚୭⠀artist + writer + animator 𓂂𓈒𓏸<-</p>
 
 ->⊹ !~[atabook](https://professorbirdhead.atabook.org/)~! ||| !~[strawpage](https://professorbirdhead.straw.page)~! ⊹<-
 
