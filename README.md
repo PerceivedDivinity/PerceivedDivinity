@@ -12,6 +12,4 @@
 
 ->⊹ !~[atabook](https://professorbirdhead.atabook.org/)~! ||| !~[strawpage](https://professorbirdhead.straw.page)~! ⊹<-
 
-->꒰ა !~[credit](https://pin.it/2UtO8WCxN)~! ໒꒱<-
-
 ![](https://files.catbox.moe/t3lez8.png)
