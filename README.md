@@ -2,13 +2,13 @@
 
 $${\color{#f7f9ea}->⊹₊\  birdhead\ ⑅ ˳⸜ ⸜  azure  ∿   minor ˎˊ˗⠀ <-}$$
   
-$${\color{#aac1d0}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-}$$
+$${\color{#f7f9ea}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-}$$
 
 ![](https://files.catbox.moe/txtwln.png)
 
-$${\color{#8096b1}-> 𓏲 ๋࣭ ࣪\ esfj⠀  ̗̀ะ⠀2w3\ 269 -<-}$$
+$${\color{#f7f9ea}-> 𓏲 ๋࣭ ࣪\ esfj⠀  ̗̀ะ⠀2w3\ 269 -<-}$$
 
-<p style="text align: center">->*ੈ♡ insert cool thingg ꔛ possible adhd + autism⠀₊˚୭⠀artist + writer + animator 𓂂𓈒𓏸<-</p>
+$${\color{#f7f9ea}->*ੈ♡ insert cool thingg ꔛ possible adhd + autism⠀₊˚୭⠀artist + writer + animator 𓂂𓈒𓏸<-}$$
 
 ->⊹ !~[atabook](https://professorbirdhead.atabook.org/)~! ||| !~[strawpage](https://professorbirdhead.straw.page)~! ||| !~[prns.cc](https://pronouns.cc/@PerceivedDivinity)~! ⊹<-
 
