@@ -8,7 +8,7 @@ $${\color{#f7f9ea}he / they / it  —  nonbinary  — demiromantic}$$
 
 $${\color{#f7f9ea}esfj\ .\ 2w3\ 269}$$
 
-$${\color{#f7f9ea}insert\ cool\ thingg\ .\ possible\ adhd\ +\ autism⠀.\⠀artist\ + writer + animator}$$
+$${\color{#f7f9ea}insert\ cool\ thingg\ .\ possible\ adhd\ +\ autism⠀.⠀artist\ + writer + animator}$$
 
 [atabook](https://professorbirdhead.atabook.org/) . [strawpage](https://professorbirdhead.straw.page) . [prns.cc](https://pronouns.cc/@PerceivedDivinity)
 
