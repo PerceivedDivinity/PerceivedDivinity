@@ -2,7 +2,7 @@
 
 $${\color{#f7f9ea}birdhead / azure\ .\ minor}$$
   
-$${\color{#f7f9ea}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-}$$
+$${\color{#f7f9ea}he / they / it  —  nonbinary  — demiromantic}$$
 
 ![](https://files.catbox.moe/txtwln.png)
 
