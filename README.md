@@ -6,7 +6,7 @@ $${\color{#aac1d0}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic 
 
 ![](https://files.catbox.moe/txtwln.png)
 
-<p style="text align: center">-> 𓏲 ๋࣭ ࣪ esfj⠀  ̗̀ะ⠀2w3 269 -<-</p>
+$${\color{#8096b1}-> 𓏲 ๋࣭ ࣪ esfj⠀  ̗̀ะ⠀2w3 269 -<-}$$
 
 <p style="text align: center">->*ੈ♡ insert cool thingg ꔛ possible adhd + autism⠀₊˚୭⠀artist + writer + animator 𓂂𓈒𓏸<-</p>
 
