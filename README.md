@@ -1,10 +1,8 @@
 ![](https://files.catbox.moe/b13aus.png)
 
-<p style="text-align: justify; text-justify: inter-word;">
-   ->⊹₊  birdhead ⑅ ˳⸜ ⸜  azure  ∿   minor ˎˊ˗⠀ <-
-</p>
+$${\color{#f7f9ea}->⊹₊\  birdhead\ ⑅ ˳⸜ ⸜  azure  ∿   minor ˎˊ˗⠀ <-}$$
   
-<p style="text align: center">->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-</p>
+$${\color{#cbd9dc}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-}$$
 
 ![](https://files.catbox.moe/txtwln.png)
 
