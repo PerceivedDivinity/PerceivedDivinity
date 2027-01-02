@@ -1,6 +1,6 @@
 ![](https://files.catbox.moe/b13aus.png)
 
-$${\color{#f7f9ea}->⊹₊\  birdhead\ ⑅ ˳⸜ ⸜  azure  ∿   minor ˎˊ˗⠀ <-}$$
+$${\color{#f7f9ea}birdhead / azure . minor}$$
   
 $${\color{#f7f9ea}->=͟͟͞♡ he / they / it  —  nonbinary  — demiromantic ぱ ႛ<-}$$
 
