@@ -10,6 +10,6 @@ $${\color{#f7f9ea}-> 𓏲 ๋࣭ ࣪\ esfj⠀  ̗̀ะ⠀2w3\ 269 -<-}$$
 
 $${\color{#f7f9ea}->*ੈ♡\ insert\ cool\ thingg\ ꔛ\ possible\ adhd\ +\ autism⠀₊˚୭⠀artist\ + writer + animator\ 𓂂𓈒𓏸<-}$$
 
-$${\color{#f7f9ea}->⊹ !~[atabook](https://professorbirdhead.atabook.org/)~! ||| !~[strawpage](https://professorbirdhead.straw.page)~! ||| !~[prns.cc](https://pronouns.cc/@PerceivedDivinity)~! ⊹<-}$$
+$${\color{#f7f9ea}->⊹\ !~[atabook](https://professorbirdhead.atabook.org/)~!\ ||| !~[strawpage](https://professorbirdhead.straw.page)~!\ ||| !~[prns.cc](https://pronouns.cc/@PerceivedDivinity)~!\ ⊹<-}$$
 
 ![](https://files.catbox.moe/te61vv.png)
